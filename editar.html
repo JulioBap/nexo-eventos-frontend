@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editar chamado - Nexo Eventos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="form-card">
+
+            <h1>Editar chamado</h1>
+
+            <form action="/chamados/atualizar" method="POST">
+
+                <input type="hidden" name="id" value="{id}">
+
+                <div class="campo">
+                    <label>Título</label>
+                    <input
+                        type="text"
+                        name="titulo"
+                        value="{titulo}"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label>Descrição</label>
+                    <textarea
+                        name="descricao"
+                        required
+                    >{descricao}</textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Solicitante</label>
+                    <input
+                        type="text"
+                        name="solicitante"
+                        value="{solicitante}"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label>Evento ou local</label>
+                    <input
+                        type="text"
+                        name="evento_local"
+                        value="{evento_local}"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label>Categoria</label>
+                    <input
+                        type="text"
+                        name="categoria"
+                        value="{categoria}"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label>Prioridade</label>
+                    <input
+                        type="text"
+                        name="prioridade"
+                        value="{prioridade}"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label>Status</label>
+                    <input
+                        type="text"
+                        name="status"
+                        value="{status}"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="btn-cadastrar">
+                    Salvar alterações
+                </button>
+
+                <a href="/" class="btn-voltar">
+                    Cancelar
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

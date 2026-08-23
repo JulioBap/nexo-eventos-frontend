@@ -1,0 +1,301 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+}
+
+
+/*CONTAINER PRINCIPAL*/
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+
+/*CARDS DO DASHBOARD*/
+
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card span {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.card strong {
+    font-size: 28px;
+}
+
+.card.urgente {
+    border-left: 5px solid #c62828;
+}
+
+
+/*FORMULÁRIO DE CHAMADOS*/
+
+.form-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.form-card h2 {
+    margin-bottom: 20px;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea,
+.campo select {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.campo textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-card button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+/*TABELA*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    text-align: left;
+    padding: 12px;
+    background-color: #eeeeee;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #dddddd;
+}
+
+tbody tr:hover {
+    background-color: #f7f7f7;
+}
+
+
+/*BOTÕES*/
+
+.btn-editar,
+.btn-excluir {
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+}
+
+.btn-editar {
+    background-color: #e0e0e0;
+    color: #222;
+}
+
+.btn-excluir {
+    background-color: #c62828;
+    color: white;
+}
+
+.btn-editar:hover,
+.btn-excluir:hover {
+    opacity: 0.85;
+}
+
+.btn-cadastrar {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-cadastrar:hover {
+    opacity: 0.85;
+}
+
+
+/*PRIORIDADES*/
+
+.prioridade,
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.prioridade.urgente {
+    background-color: #fde8e8;
+    color: #c62828;
+}
+
+.prioridade.alta {
+    background-color: #fff3e0;
+    color: #e65100;
+}
+
+.prioridade.normal {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.prioridade.baixa {
+    background-color: #eeeeee;
+    color: #555;
+}
+
+
+/*STATUS */
+
+.status.aberto {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.status.em-andamento {
+    background-color: #fff3e0;
+    color: #e65100;
+}
+
+.status.resolvido {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+
+/*CABEÇALHO*/
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topo h1 {
+    margin-bottom: 0;
+}
+
+.btn-sair {
+    text-decoration: none;
+    background-color: #e0e0e0;
+    color: #222;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-sair:hover {
+    background-color: #d5d5d5;
+}
+
+
+/* LOGIN */
+
+.login-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-card h1 {
+    margin-bottom: 30px;
+}
+
+.login-card h2 {
+    margin-bottom: 20px;
+}
+
+.btn-login {
+    width: 100%;
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 11px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-login:hover {
+    opacity: 0.85;
+}
+.btn-voltar {
+    display: inline-block;
+    margin-left: 10px;
+    text-decoration: none;
+    background-color: #e0e0e0;
+    color: #222;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-voltar:hover {
+    background-color: #d5d5d5;
+}
